@@ -62,6 +62,7 @@ The handling of data is done using the **Microsoft Access Databases** and **SQL*
 
 ### EXAMPLE OF SOME MCOS SAVED IN DATABASE:
 ![Screenshot (863)](https://user-images.githubusercontent.com/98107411/193636663-618cf449-04cd-40bf-8dec-d26133251b04.png)
+
 ![Screenshot (865)](https://user-images.githubusercontent.com/98107411/193636669-714a821a-c9fc-4964-a9ae-f7d25eafdfce.png)
 
 ### USER DATA TABLE:
