@@ -66,7 +66,7 @@ The handling of data is done using the **Microsoft Access Databases** and **SQL*
 ![Screenshot (865)](https://user-images.githubusercontent.com/98107411/193636669-714a821a-c9fc-4964-a9ae-f7d25eafdfce.png)
 
 ### USER DATA TABLE:
-![image](https://user-images.githubusercontent.com/98107411/193635543-2102aefe-e822-4f13-a6c0-51b65ea2f57c.png)
+![Screenshot (864)](https://user-images.githubusercontent.com/98107411/193638124-586e447a-c059-4ff3-87ce-2f9629c730e8.png)
 
 ### RECORD TABLE:
 ![image](https://user-images.githubusercontent.com/98107411/193635432-d94ed842-2482-49cd-afc4-25bb04bf37d9.png)
